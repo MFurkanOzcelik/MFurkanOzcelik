@@ -1,9 +1,16 @@
-<picture>
+<p>
+  <a href="https://mfurkanozcelik.github.io"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="city-day-phone.svg">
   <source media="(max-width: 600px)" srcset="city-phone.svg">
   <source media="(prefers-color-scheme: light)" srcset="city-day.svg">
   <img src="city.svg" width="100%" alt="Muhammet Furkan Özçelik, Management Information Systems student. Pixel city: a train crosses a viaduct over the river and a cat watches from a roof.">
-</picture>
+</picture></a>
+</p>
+
+<p align="center">
+  <a href="https://mfurkanozcelik.github.io"><b>Visit my portfolio</b></a><br>
+  Watch all three apps at work, and solve a chess puzzle.
+</p>
 
 <p align="center">
   <a href="https://github.com/MFurkanOzcelik/nesos"><picture><source media="(prefers-color-scheme: light)" srcset="nesos-day.svg"><img src="nesos.svg" width="264" alt="Nesos: a small island for the top of your screen. Made with Rust and Slint."></picture></a>
