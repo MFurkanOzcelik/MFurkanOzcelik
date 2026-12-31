@@ -1,9 +1,4 @@
-<a href="https://mfurkanozcelik.github.io"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="cover-phone-day.svg">
-  <source media="(max-width: 600px)" srcset="cover-phone.svg">
-  <source media="(prefers-color-scheme: light)" srcset="cover-day.svg">
-  <img src="cover.svg" width="100%" alt="I build the apps I want to use myself. Muhammet Furkan Özçelik, Management Information Systems student.">
-</picture></a>
+<a href="https://mfurkanozcelik.github.io"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="cover-phone-day.svg"><source media="(max-width: 600px)" srcset="cover-phone.svg"><source media="(prefers-color-scheme: light)" srcset="cover-day.svg"><img src="cover.svg" width="100%" alt="I build the apps I want to use myself. Muhammet Furkan Özçelik, Management Information Systems student."></picture></a>
 
 **[Portfolio](https://mfurkanozcelik.github.io)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/muhammet-furkan-ozcelik)**
 
