@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://github.com/MFurkanOzcelik/nesos"><picture><source media="(max-width: 600px)" srcset="app-nesos-phone.svg"><img src="app-nesos.svg" align="right" width="420" alt="The Nesos island shows the clock, then the song that is playing, then a question from Claude Code"></picture></a>
+<a href="https://github.com/MFurkanOzcelik/nesos"><img src="app-nesos.svg" align="right" width="420" alt="The Nesos island shows the clock, then the song that is playing, then a question from Claude Code"></a>
 
 ### Nesos
 
@@ -19,7 +19,7 @@ A small island at the top of the Windows screen for your music, notifications, c
 
 <br clear="all">
 
-<a href="https://play.google.com/store/apps/details?id=com.mfurkanozcelik.chesslab"><picture><source media="(max-width: 600px)" srcset="app-chesslab-phone.svg"><img src="app-chesslab.svg" align="right" width="420" alt="ChessLab solves a mate in two from Morphy's Opera Game"></picture></a>
+<a href="https://play.google.com/store/apps/details?id=com.mfurkanozcelik.chesslab"><img src="app-chesslab.svg" align="right" width="420" alt="ChessLab solves a mate in two from Morphy's Opera Game"></a>
 
 ### ChessLab
 
@@ -34,7 +34,7 @@ A chess trainer for Android. It picks puzzles for you, analyses your games and l
 
 <br clear="all">
 
-<a href="https://github.com/MFurkanOzcelik/arsiv"><picture><source media="(max-width: 600px)" srcset="app-arsiv-phone.svg"><img src="app-arsiv.svg" align="right" width="420" alt="A document opens in the Arşiv library and gets a highlight and a note"></picture></a>
+<a href="https://github.com/MFurkanOzcelik/arsiv"><img src="app-arsiv.svg" align="right" width="420" alt="A document opens in the Arşiv library and gets a highlight and a note"></a>
 
 ### Arşiv
 
